@@ -1,6 +1,6 @@
 # Meet Buddy
 
-A private Chrome extension that helps you during meetings. It shows a live transcript, answers questions quietly in a side panel, and (coming soon) writes the meeting notes afterwards.
+A Chrome extension that helps you follow meetings. It shows a live transcript, lets you ask quick questions about the conversation in a side panel, and (coming soon) writes the meeting notes afterwards.
 
 Works with meetings in Chrome: Google Meet, and Zoom or Teams opened in the browser.
 
